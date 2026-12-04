@@ -32,7 +32,7 @@ The new **EPEM** SDK board contains all of the original proven [IPEM](https://gi
 -   25-09-10 - Preproduction EPEM board, tested and finalised production layout and boards ready for fulfillment.
 -   25-09-04 - Much appreciated Kickstarter support and now collating the backer pledges and orders. Thank you.
 -   25-09-02 - Kickstarter complete and project fully funded.
--   25-08    - Preproduction board in preperation for final testing
+-   25-08    - Preproduction board in preparation for final testing
 -   25-07-31 - YouTube Video Published [EPEM](https://www.youtube.com/watch?v=buDLhy5ddp8&ab_channel=DitroniX)
 -   25-07-31 - Preparing for launch on [Kickstarter](https://www.kickstarter.com/projects/ditronix/epem-ethernet-power-energy-monitor)
 -   25-07-31 - Prototype Beta boards arrived and looking great!
@@ -390,7 +390,7 @@ This is a worldwide community project and is able to be integrated in so many sy
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
