@@ -22,6 +22,17 @@ This folder contains Example Source Code and Information to help you develop and
 
 For configuration information, please see README in root of the GitHub Code folder.
 
+[Project README](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor#readme)
+
+## Further information
+
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions) for questions and feedback |
+| [Datasheets and information](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Project documentation](https://ditronix.github.io/projects/epem/) · [Product brochure](https://ditronix.github.io/projects/epem/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
 **Dave Williams · Maidstone, UK**
