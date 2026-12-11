@@ -34,7 +34,7 @@ The **EPEM** is **ESP32-C6** based and the following examples/information should
 
 **Home Assistant (ESPHome)** support is also provided.
 
-[Additional Home Assistant (ESPHome), component repository can be found here](https://github.com/DitroniX/Home-Assistant-Dev)
+[Additional Home Assistant and ESPHome documentation](https://ditronix.github.io/code/Home-Assistant-Dev/components/)
 
 
 # Example Environments
