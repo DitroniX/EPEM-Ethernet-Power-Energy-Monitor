@@ -1,5 +1,17 @@
-
 # ** EPEM **
+
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Arduino IDE](ArduinoIDE/) | Arduino sketches (16 entry files). |
+| [Home Assistant and ESPHome](HomeAssistant-ESPHome/) | Home Assistant or ESPHome examples and configuration. |
+| [PlatformIO](PlatformIO/) | PlatformIO project files and examples (2 entry files). |
+| [Tasmota](Tasmota/) | Supporting files and documentation. |
+<!-- /ditronix-code-index -->
 
 This folder contains Example Source Code and Information to help you develop and experiment, using the **EPEM Ethernet Power Energy Monitor** board.
 
@@ -149,4 +161,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-

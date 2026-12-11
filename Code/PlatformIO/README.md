@@ -1,3 +1,14 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
+
+| Folder | Contents |
+| --- | --- |
+| [FLEX LITE Test Code for EPEM ATM90E32](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E32/) | PlatformIO project files and examples. |
+| [FLEX LITE Test Code for EPEM ATM90E36](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E36/) | PlatformIO project files and examples. |
+<!-- /ditronix-code-index -->
+
 **EPEM ESP32-C6 ATM90E36 Ethernet Power Energy Monitor SDK**
 
 Please also see the [FLeX Test Code](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware)
