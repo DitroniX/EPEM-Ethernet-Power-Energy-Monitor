@@ -5,12 +5,19 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Arduino IDE](ArduinoIDE/) | Arduino sketches (16 entry files). |
-| [Home Assistant and ESPHome](HomeAssistant-ESPHome/) | Home Assistant or ESPHome examples and configuration. |
-| [PlatformIO](PlatformIO/) | PlatformIO project files and examples (2 entry files). |
-| [Tasmota](Tasmota/) | Supporting files and documentation. |
+| [Arduino IDE](ArduinoIDE/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [Home Assistant and ESPHome](HomeAssistant-ESPHome/) | Home Assistant and ESPHome configuration or component examples for this board. |
+| [Tasmota](Tasmota/) | Tasmota example files for this board. |
 <!-- /ditronix-code-index -->
 
 This folder contains Example Source Code and Information to help you develop and experiment, using the **EPEM Ethernet Power Energy Monitor** board.

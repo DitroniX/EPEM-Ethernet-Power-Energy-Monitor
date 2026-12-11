@@ -3,24 +3,41 @@
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ATM90E36 Test](ATM90E36_Test/) | Arduino sketches. |
-| [Comm Port Test](Comm_Port_Test/) | Arduino sketches. |
-| [DS3231 Test](DS3231_Test/) | Arduino sketches. |
-| [ETH Test](ETH_Test/) | Arduino sketches. |
-| [Ethernet Basic Test](Ethernet_Basic_Test/) | Arduino sketches. |
-| [FET GP2 Test](FET_GP2_Test/) | Arduino sketches. |
-| [GetMAC Serial Test](GetMAC_Serial_Test/) | Arduino sketches. |
-| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
-| [LED GP22 LED Test](LED_GP22_LED_Test/) | Arduino sketches. |
-| [OneWire Temperature Test](OneWire_Temperature_Test/) | Arduino sketches. |
-| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
-| [RS-485 Comms Test](RS-485_Comms_Test/) | Arduino sketches. |
-| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Arduino sketches. |
-| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Arduino sketches. |
-| [TMP102 Test](TMP102_Test/) | Arduino sketches. |
-| [WiFiScan Test](WiFiScan_Test/) | Arduino sketches. |
+| [Comm Port Test](Comm_Port_Test/) | Check which serial port is available and confirm console output. |
+| [GetMAC Serial Test](GetMAC_Serial_Test/) | Print the Wi-Fi MAC address and ESP chip identifier on the serial console. |
+
+### Metering and calibration
+
+| Example or folder | What it provides |
+| --- | --- |
+| [ATM90E36 Test](ATM90E36_Test/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [DS3231 Test](DS3231_Test/) | Exercise the DS3231 real-time clock. |
+| [FET GP2 Test](FET_GP2_Test/) | Switch the configured FET output during bench testing. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | List addresses that acknowledge on the I²C bus. |
+| [LED GP22 LED Test](LED_GP22_LED_Test/) | Exercise the named onboard indicator LED. |
+| [OneWire Temperature Test](OneWire_Temperature_Test/) | Exercise the 1-Wire sensor interface. |
+| [RGB LED Test](RGB_LED_Test/) | Exercise the addressable RGB LED output. |
+| [TMP102 Test](TMP102_Test/) | Read temperature from the TMP102 sensor. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [ETH Test](ETH_Test/) | Check wired Ethernet link and network setup. |
+| [Ethernet Basic Test](Ethernet_Basic_Test/) | Check wired Ethernet link and network setup. |
+| [RS-485 Comms Test](RS-485_Comms_Test/) | Exercise RS-485 serial communication. |
+| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Receive RS-485 traffic and report incoming data on the serial console. |
+| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Send a test message over RS-485 and check it at a receiving device. |
+| [WiFiScan Test](WiFiScan_Test/) | Scan for nearby Wi-Fi networks and report them to serial. |
 <!-- /ditronix-code-index -->
 
 **EPEM ESP32-C6 ATM90E36 Ethernet Power Energy Monitor SDK**
