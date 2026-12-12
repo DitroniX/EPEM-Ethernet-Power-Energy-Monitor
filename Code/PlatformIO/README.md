@@ -7,6 +7,7 @@
 - [Rogowski coils](https://ditronix.github.io/projects/epem/AC-Current-and-Power---Rogowski-Coils)
 - [ATM90E32AS firmware example values](https://ditronix.github.io/projects/epem/ATM90E32AS-firmware-example-values)
 - [ATM90E36A firmware example values](https://ditronix.github.io/projects/epem/ATM90E36A-firmware-example-values)
+
 - [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
 
 Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
