@@ -1,5 +1,9 @@
 ## EPEM ESP32-C6 ATM90E36 ATM90E32 Ethernet Power Energy Monitor SDK
 
+## Reference documents
+
+- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
+
 [CT Clamps](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [ATM90E32AS firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values)
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**

@@ -1,6 +1,14 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/epem/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/epem/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E32AS firmware example values](https://ditronix.github.io/projects/epem/ATM90E32AS-firmware-example-values)
+- [ATM90E36A firmware example values](https://ditronix.github.io/projects/epem/ATM90E36A-firmware-example-values)
+- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
+
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
 ### Getting started
