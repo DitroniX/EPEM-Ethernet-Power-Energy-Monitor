@@ -6,19 +6,31 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 [EPEM documentation](https://ditronix.github.io/projects/epem/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
 
+## RF Module Certification
+
+These reports cover the named radio modules and the tests identified in each report.
+
+### Europe (CE) module reports
+
+- [ESP32-C6-MINI-1 CE Certification](ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [ESP32-C6-MINI-1U CE Certification](ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+
+### Other regional documents
+
+- [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [KC Cert for ESP32-C6-MINI-1 2025.9.10](KC%20Cert%20for%20ESP32-C6-MINI-1_2025.9.10.pdf)
+
+### Other certification PDFs module reports
+
+- [CCAF25Y10610T3](_CCAF25Y10610T3.pdf)
+- [ESP32-C6-MINI-1 ANATEL Certification](ESP32-C6-MINI-1%20ANATEL%20Certification.pdf)
+
 ## Europe (CE)
 
 **United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
 
 - [Certificate-CE-W5500-EVB-Pico](Certificate-CE-W5500-EVB-Pico.pdf)
 - [Certificate-CE-W5500-EVB-Pico2](Certificate-CE-W5500-EVB-Pico2.pdf)
-- [ESP32-C6-MINI-1 CE Certification](ESP32-C6-MINI-1%20CE%20Certification.pdf)
-- [ESP32-C6-MINI-1U CE Certification](ESP32-C6-MINI-1U%20CE%20Certification.pdf)
-
-## Other regional documents
-
-- [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
-- [KC Cert for ESP32-C6-MINI-1 2025.9.10](KC%20Cert%20for%20ESP32-C6-MINI-1_2025.9.10.pdf)
 
 ## Wireless programme and interoperability records
 
@@ -28,12 +40,10 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 ## Other certification PDFs
 
-- [CCAF25Y10610T3](_CCAF25Y10610T3.pdf)
 - [Critical Safety Certification](Critical%20Safety%20Certification.pdf)
 - [Environmental Compliance Declaration for Espressif Products](Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
 - [EPEM E32 DoC 2025](EPEM%20E32%20DoC%202025.pdf)
 - [EPEM E36 DoC 2025](EPEM%20E36%20DoC%202025.pdf)
-- [ESP32-C6-MINI-1 ANATEL Certification](ESP32-C6-MINI-1%20ANATEL%20Certification.pdf)
 - [EU Declaration of Conformity for Espressif Modules and Development Boards](EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
 - [Microchip REACH Statement](Microchip_REACH_Statement.pdf)
 - [Microchip RoHS Certificate](Microchip_RoHS_Certificate.pdf)
