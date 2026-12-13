@@ -1,5 +1,7 @@
 # FleX - DitroniX Power Energy Monitor Firmware
 
+**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
+
 ## Reference documents
 
 - [CT clamps](https://ditronix.github.io/projects/epem/AC-Current-and-Power---CT-Clamps)
