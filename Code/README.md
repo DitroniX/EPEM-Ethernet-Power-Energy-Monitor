@@ -34,11 +34,33 @@ Read the chosen example’s README, configuration and source header before build
 ```text
 Code/
 ├── ArduinoIDE/                       Standalone Arduino sketches
+│   ├── ATM90E36_Test/                ATM90E36 energy monitor
+│   ├── Comm_Port_Test/               Serial communications
+│   ├── DS3231_Test/                  RTC
+│   ├── ETH_Test/                     Ethernet
+│   ├── Ethernet_Basic_Test/          Basic Ethernet
+│   ├── FET_GP2_Test/                 FET GPIO2
+│   ├── GetMAC_Serial_Test/           MAC address
+│   ├── I2C_Port_Scanner_Test/        I²C scanner
+│   ├── LED_GP22_LED_Test/            LED GPIO22
+│   ├── OneWire_Temperature_Test/     OneWire temperature
+│   ├── RGB_LED_Test/                 RGB LED
+│   ├── RS_485_Comms_RX_Test/         RS-485 receive
+│   ├── RS_485_Comms_TX_Test/         RS-485 transmit
+│   ├── RS-485_Comms_Test/            RS-485 communications
+│   ├── TMP102_Test/                  TMP102 temperature
+│   └── WiFiScan_Test/                Wi-Fi scan
 ├── HomeAssistant-ESPHome/            Home Assistant and ESPHome examples
+│   ├── EPEM Ethernet Example/        Ethernet integration
+│   ├── EPEM OLED Example/            OLED integration
+│   └── EPEM WiFI Example/            Wi-Fi integration
 ├── PlatformIO/                       PlatformIO projects
 │   ├── FLEX LITE Test Code for EPEM ATM90E32/  ATM90E32 firmware
 │   └── FLEX LITE Test Code for EPEM ATM90E36/  ATM90E36 firmware
 └── Tasmota/                          Tasmota examples
+    ├── EPEM Ethernet Example/        Ethernet configuration
+    ├── EPEM OLED Example/            OLED configuration
+    └── EPEM WiFI Example/            Wi-Fi configuration
 ```
 
 This folder contains Example Source Code and Information to help you develop and experiment, using the **EPEM Ethernet Power Energy Monitor** board.
