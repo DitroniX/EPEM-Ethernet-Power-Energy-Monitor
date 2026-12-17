@@ -29,6 +29,18 @@ Read the chosen example’s README, configuration and source header before build
 | [Tasmota](Tasmota/) | Tasmota example files for this board. |
 <!-- /ditronix-code-index -->
 
+## Firmware tree
+
+```text
+Code/
+├── ArduinoIDE/                       Standalone Arduino sketches
+├── HomeAssistant-ESPHome/            Home Assistant and ESPHome examples
+├── PlatformIO/                       PlatformIO projects
+│   ├── FLEX LITE Test Code for EPEM ATM90E32/  ATM90E32 firmware
+│   └── FLEX LITE Test Code for EPEM ATM90E36/  ATM90E36 firmware
+└── Tasmota/                          Tasmota examples
+```
+
 This folder contains Example Source Code and Information to help you develop and experiment, using the **EPEM Ethernet Power Energy Monitor** board.
 
   The purpose of the test code is to cycle through the various main functions of the board, as part of board bring up testing and product learning.
