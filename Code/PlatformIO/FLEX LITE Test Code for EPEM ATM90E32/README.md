@@ -1,13 +1,33 @@
 # FleX - DitroniX Power Energy Monitor Firmware
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+FLEX LITE Test Code for EPEM ATM90E32/
+├── include/
+│   ├── ATM90E3x.h
+│   └── Hardware.h
+├── src/
+│   ├── ATM90E3x.cpp
+│   └── main.cpp
+├── Configuration Header Examples.md
+├── Example Output E32.md
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 **PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
 
 ## Reference documents
 
-- [CT clamps](https://ditronix.github.io/projects/epem/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://ditronix.github.io/projects/epem/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E32AS firmware example values](https://ditronix.github.io/projects/epem/ATM90E32AS-firmware-example-values)
-- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
+- [Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E32 / ATM90E36 register reference](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-ATM90E36-Registers)
+- [ATM90E32AS firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values)
+- [ATM90E36A firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
 ## FLeX Development Code Variants
 

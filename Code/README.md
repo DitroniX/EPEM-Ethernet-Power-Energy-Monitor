@@ -2,12 +2,12 @@
 
 ## Reference documents
 
-- [CT clamps](https://ditronix.github.io/projects/epem/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://ditronix.github.io/projects/epem/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E32AS firmware example values](https://ditronix.github.io/projects/epem/ATM90E32AS-firmware-example-values)
-- [ATM90E36A firmware example values](https://ditronix.github.io/projects/epem/ATM90E36A-firmware-example-values)
-
-- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
+- [Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E32 / ATM90E36 register reference](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-ATM90E36-Registers)
+- [ATM90E32AS firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values)
+- [ATM90E36A firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
 <!-- ditronix-code-index -->
 ## Example index
@@ -215,5 +215,3 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
-
-
