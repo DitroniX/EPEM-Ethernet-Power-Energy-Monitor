@@ -18,7 +18,7 @@ Hardware reference files, component documents and design graphics available in t
 - [Atmel M90E36A Datasheet (Annotated)](Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
 - [Atmel-46004-SE-M90E36A-Datasheet](Atmel-46004-SE-M90E36A-Datasheet.pdf)
 - [Atmel-46103-SE-M90E32AS-ApplicationNote](Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
-- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote.pdf)
 - [Chipanalog CS485xx Datasheet Version1.03en](Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
 - [DS3231 Datasheet](DS3231%20Datasheet.pdf)
 - [EPEM AC Input](EPEM%20AC%20Input.pdf)
