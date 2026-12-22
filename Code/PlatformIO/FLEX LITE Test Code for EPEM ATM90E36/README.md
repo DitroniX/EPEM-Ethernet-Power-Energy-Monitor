@@ -59,9 +59,9 @@ The Single Phase jumpers are inserted, so the 12V AC voltage on input one, is al
 
 It is important to ensure the 2mm jumpers are inserted as shown below.
 
-![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Jumpers.jpg)
+![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Jumpers/EPEM%20E36%20Jumpers.jpg)
 
-![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Bottom.jpg)
+![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20E36%20Bottom.jpg)
 
 
 ## **The Code**
@@ -122,8 +122,8 @@ VSCode / Platform IO base, ATM90E36 Registers/Code Merged, Adapted, Updated, Sof
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Datasheets and information](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Documents) for hardware documentation | [Issues](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Documents/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
 | [Project documentation](https://ditronix.github.io/projects/epem/) · [Product brochure](https://ditronix.github.io/projects/epem/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)

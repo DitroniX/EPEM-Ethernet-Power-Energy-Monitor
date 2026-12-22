@@ -12,19 +12,19 @@ The new **EPEM** SDK board contains all of the original proven [IPEM](https://gi
 
 **Also see then new** [**IPEM SIX**](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor)
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/epem/)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/epem/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
-![PEM Power Energy IoT Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20Power%20Energy%20Monitor.png)
+![PEM Power Energy IoT Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20Power%20Energy%20Monitor.png)
 
-![EPEM ATM90E36 - Ethernet Power Energy Monitor Overview](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20EPEM%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png?raw=true)
+![EPEM ATM90E36 - Ethernet Power Energy Monitor Overview](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20EPEM%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png?raw=true)
 
-![EPEM ATM90E36A SDK board](Datasheets%20and%20Information/EPEM%20E36%20SDK%20Board.png)
+![EPEM ATM90E36A SDK board](Images/EPEM%20E36%20SDK%20Board.png)
 
-![EPEM ATM90E32 - Ethernet Power Energy Monitor Overview](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20EPEM%20ATM90E32%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png?raw=true)
+![EPEM ATM90E32 - Ethernet Power Energy Monitor Overview](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20EPEM%20ATM90E32%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png?raw=true)
 
 ## Purchase
 
@@ -58,13 +58,13 @@ Check the DitroniX website for EPEM boards, kit options and compatible accessori
 
 _EPEM Ethernet Power Energy Monitor - ESP32-C6 ATM90E36_
 
-![EPEM E36 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ATM90E36%20Production%20Board%20(1).jpg?raw=true)
-![EPEM E36 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ATM90E36%20Production%20Board%20(2).jpg?raw=true)
+![EPEM E36 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20ATM90E36%20Production%20Board%20(1).jpg?raw=true)
+![EPEM E36 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20ATM90E36%20Production%20Board%20(2).jpg?raw=true)
 
 _EPEM Ethernet Power Energy Monitor - ESP32-C6 ATM90E32_
 
-![EPEM E32 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ATM90E32%20Board%20Angled.jpg?raw=true)
-![EPEM E32 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ATM90E32%20Board%20-%20Top.png?raw=true)
+![EPEM E32 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20ATM90E32%20Board%20Angled.jpg?raw=true)
+![EPEM E32 - Ethernet Power Energy Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20ATM90E32%20Board%20-%20Top.png?raw=true)
 
 ## Features
 
@@ -405,8 +405,8 @@ This is a worldwide community project and is able to be integrated in so many sy
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Datasheets and information](Documents/) for hardware documentation | [Issues](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](Documents/Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
 | [Project wiki](https://ditronix.github.io/projects/epem/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
@@ -439,3 +439,11 @@ Code/
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
 
+
+## Repository folders
+
+- [Code](Code/) — firmware and examples.
+- [Documents](Documents/) — schematics, datasheets, guides, diagrams, jumper illustrations and certification.
+- [Images](Images/) — product photographs and branding.
+
+The Wiki and documentation website use the shared files in this repository.
