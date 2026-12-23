@@ -1,4 +1,4 @@
-# ** EPEM **
+# EPEM
 
 <!-- ditronix-code-introduction -->
 Use this folder to explore the code and firmware for **EPEM**. The available folders include `ArduinoIDE`, `HomeAssistant-ESPHome`, `PlatformIO`, `Tasmota`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
