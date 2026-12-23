@@ -1,3 +1,20 @@
+# EPEM Home Assistant and ESPHome
+
+Use ESPHome to connect your EPEM energy monitor to Home Assistant. The [DitroniX Home Assistant area](https://docs.ditronix.net/projects/home-assistant/) brings together setup guidance, board examples and supporting components.
+
+## Choose the component for your EPEM
+
+| EPEM metering device | ESPHome support | Where to start |
+| --- | --- | --- |
+| **ATM90E36 (EPEM E36)** | Uses the DitroniX external component in `components/ATM90E36`. | [EPEM ATM90E36 examples](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/EPEM%20ATM90E36/) and [ATM90E36 component](https://docs.ditronix.net/code/Home-Assistant-Dev/components/ATM90E36/). |
+| **ATM90E32 (EPEM E32)** | Supported directly within ESPHome by the built-in `atm90e32` sensor platform; the DitroniX ATM90E36 external component is not needed. | [ESPHome ATM90E32 documentation](https://esphome.io/components/sensor/atm90e32/). |
+
+For EPEM E36, start with the example YAML in the Home Assistant area. Its `external_components` section loads `ATM90E36` from the DitroniX Home-Assistant-Dev repository. The [component page](https://docs.ditronix.net/code/Home-Assistant-Dev/components/ATM90E36/) provides access to the implementation used by those examples.
+
+Check the fitted metering device and board revision before choosing a configuration. Review the SPI pins, chip-select, network settings and calibration values for your board, supply your own local secrets, and validate the YAML in ESPHome Device Builder before installing. The E32 and E36 configurations are not interchangeable.
+
+The examples below cover additional EPEM networking and display features.
+
 ## Getting started
 
 Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
