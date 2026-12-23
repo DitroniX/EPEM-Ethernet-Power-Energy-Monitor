@@ -1,5 +1,11 @@
 ## EPEM ESP32-C6 ATM90E36 ATM90E32 Ethernet Power Energy Monitor SDK
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
@@ -12,9 +18,6 @@ The new **EPEM** SDK board contains all of the original proven [IPEM](https://gi
 
 **Also see then new** [**IPEM SIX**](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor)
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/epem/)
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
-[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
@@ -130,7 +133,6 @@ My design focus was to maintain the original IPEM board size of 85x55mm, maintai
 -   Remove Solder Jumpers
 
 In addition, although the board is multi-layer, I wanted to try and keep all SMT ideally to one side in order to keep the board mechanical skyline as low and compact as possible, this meant all standard passive components shrinking down to very small size and so including more features for the user.
-
 
 
 ### **MCU Change**
