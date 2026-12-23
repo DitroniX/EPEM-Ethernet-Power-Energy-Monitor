@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/epem/Updates) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
@@ -19,7 +19,6 @@ The new **EPEM** SDK board contains all of the original proven [IPEM](https://gi
 **Also see then new** [**IPEM SIX**](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor)
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
 ![PEM Power Energy IoT Monitor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20Power%20Energy%20Monitor.png)
 

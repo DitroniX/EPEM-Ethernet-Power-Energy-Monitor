@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **EPEM**. The available fol
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/epem/Updates) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
