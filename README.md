@@ -1,10 +1,26 @@
-## EPEM ESP32-C6 ATM90E36 ATM90E32 Ethernet Power Energy Monitor SDK
+# EPEM ESP32-C6 ATM90E36 ATM90E32 Ethernet Power Energy Monitor SDK
+
+<!-- ditronix-project-overview -->
+EPEM combines an ESP32-C6, dedicated energy metering, Ethernet and RS-485 for connected mains power and energy monitoring.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/epem/) · [Jumper settings](https://docs.ditronix.net/projects/epem/Jumper-Settings-and-Testing) · [Home Assistant](https://docs.ditronix.net/projects/epem/Home-Assistant-and-ESPHome) · [Board devices](https://docs.ditronix.net/projects/epem/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/epem/Updates) · [Discussions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Board variants | E32 uses ATM90E32; E36 uses ATM90E36. Match the firmware to the fitted device. |
+| Networking | Ethernet and ESP32-C6 wireless connectivity. |
+| Sensors | CT clamp and Rogowski current-sensor options. |
+| Interfaces | RS-485, real-time clock and expansion connections. |
+| Development | Arduino, PlatformIO and ESPHome examples for the relevant variant. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## Reference documents
 
