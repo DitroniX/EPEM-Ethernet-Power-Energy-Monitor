@@ -1,0 +1,11 @@
+
+
+# Editable documentation masters stay local; publish PDF/PNG outputs.
+*.[sS][vV][gG]
+*.[vV][sS][dD]
+*.[vV][sS][dD][xX]
+*.[vV][dD][xX]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[dD][oO][cC][mM]
+Documents/Local-Source-Masters/
